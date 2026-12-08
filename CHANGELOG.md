@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the yum-erlang_solutions cookbook.
 
+## [3.0.2](https://github.com/sous-chefs/yum-erlang_solutions/compare/v3.0.1...v3.0.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([4331eda](https://github.com/sous-chefs/yum-erlang_solutions/commit/4331eda2ba7c2406471736c5a8a78f2ad3bf3690))
+
 ## [3.0.1](https://github.com/sous-chefs/yum-erlang_solutions/compare/v3.0.0...v3.0.1) (2026-07-09)
 
 
